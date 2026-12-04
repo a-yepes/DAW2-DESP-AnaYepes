@@ -1,0 +1,12 @@
+# Secretos: nunca al repositorio
+.env
+.env.*
+!.env.example
+
+# Claves SSH
+*.pem
+*.key
+*.ppk
+
+# Temporales
+*.log

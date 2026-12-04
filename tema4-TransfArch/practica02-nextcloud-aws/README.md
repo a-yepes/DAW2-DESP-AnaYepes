@@ -373,8 +373,6 @@ practica02-nextcloud-aws/
     ├── 11-prueba-local.png
     ├── 12-security-group.png
     ├── 13-enlace-publico.png
-    ├── 14-login-ana1.png
-    └── 15-github-repo.png
 ```
 
 > `.env` (contraseñas reales) y `labsuser.pem` no están en el repositorio por seguridad.

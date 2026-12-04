@@ -1,0 +1,15 @@
+# Claves y credenciales: nunca al repositorio
+*.pem
+*.ppk
+*.key
+id_rsa*
+id_ed25519*
+.env
+.env.*
+!.env.example
+
+# Copias de seguridad y basura del sistema
+*.bak
+*.swp
+Thumbs.db
+desktop.ini

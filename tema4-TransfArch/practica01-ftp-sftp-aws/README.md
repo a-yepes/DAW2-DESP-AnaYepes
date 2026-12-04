@@ -1,17 +1,7 @@
 # Práctica 01. FTP y SFTP sobre AWS EC2
 
-## 1. Datos del alumno
 
-| Campo | Valor |
-|---|---|
-| Nombre y apellidos | Ana Yepes Campillo |
-| Usuario GitHub | `a-yepes` |
-| ID_ALUMNO | `ayepes` |
-| IP pública EC2 usada en las pruebas | `100.31.251.198` |
-| Región AWS | us-east-1 (AWS Academy Learner Lab) |
-
-
-### Identificadores utilizados
+## 1. Identificadores utilizados
 
 | Elemento | Valor |
 |---|---|

@@ -1,0 +1,12 @@
+=== FECHA Y HOST ===
+Fri Dec  4 17:03:00 UTC 2026
+ftp-ayepes
+=== USUARIOS Y GRUPOS ===
+uid=1002(ftp_ayepes) gid=1002(ftp_ayepes) groups=1002(ftp_ayepes),100(users),1001(grupo_ayepes)
+grupo_ayepes:x:1001:ftp_ayepes
+=== PUERTOS EN ESCUCHA ===
+tcp   LISTEN 0      4096             0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1062,fd=3),("systemd",pid=1,fd=95))
+tcp   LISTEN 0      32               0.0.0.0:21        0.0.0.0:*    users:(("vsftpd",pid=2361,fd=3))                      
+tcp   LISTEN 0      4096                [::]:22           [::]:*    users:(("sshd",pid=1062,fd=4),("systemd",pid=1,fd=96))
+=== ESTADO SERVICIO VSFTPD ===
+active

@@ -1,0 +1,5 @@
+Prueba de transferencia FTP/SFTP - Practica 01 Tema 4
+Nombre: Ana Yepes Campillo
+Usuario GitHub: a-yepes (ID_ALUMNO: ayepes)
+Fecha y hora de la prueba: 04/12/2026 17:33:52
+IP publica EC2: 100.31.251.198

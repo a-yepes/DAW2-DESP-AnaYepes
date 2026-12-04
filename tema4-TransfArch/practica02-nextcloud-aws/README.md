@@ -17,7 +17,7 @@ Internet
                               └── db  : mariadb:11.4          (3306 solo en la red interna)
 ```
 
-![Arquitectura](docs/arquitectura-practica02.jpg)
+![Arquitectura](docs/arquitectura-practica02.png)
 
 La base de datos **no publica ningún puerto** al exterior: solo Nextcloud la alcanza, por el nombre de servicio `db` dentro de la red de Compose. Los datos persisten en dos volúmenes nombrados: `nextcloud_data` (aplicación y ficheros) y `db_data` (base de datos).
 
